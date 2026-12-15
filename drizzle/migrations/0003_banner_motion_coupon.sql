@@ -1,0 +1,1 @@
+ALTER TABLE public.settings ADD COLUMN IF NOT EXISTS banner_scrolling boolean NOT NULL DEFAULT false, ADD COLUMN IF NOT EXISTS banner_coupon_code text NOT NULL DEFAULT '';

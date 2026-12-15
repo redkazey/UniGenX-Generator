@@ -1,0 +1,1 @@
+ALTER TABLE public.settings ADD COLUMN price_master numeric NOT NULL DEFAULT 0 CHECK(price_master >= 0);

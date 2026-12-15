@@ -1,0 +1,5 @@
+CREATE INDEX IF NOT EXISTS audio_stock_status_reserved_until_idx ON public.audio_stock(status,reserved_until);
+CREATE INDEX IF NOT EXISTS audio_stock_order_id_idx ON public.audio_stock(order_id);
+CREATE FUNCTION public.audio_stock_public_summary() RETURNS jsonb LANGUAGE plpgsql SET search_path = public AS $$ DECLARE result jsonb; BEGIN UPDATE public.audio_stock a SET status='ready',order_id=NULL,reserved_until=NULL WHERE a.status='reserved' AND a.reserved_until<now() AND NOT EXISTS(SELECT 1 FROM public.orders o WHERE o.id=a.order_id AND o.status='paid'); SELECT jsonb_build_object('ready',count(*) FILTER (WHERE status='ready'),'reserved',count(*) FILTER (WHERE status='reserved'),'sold',count(*) FILTER (WHERE status='sold')) INTO result FROM public.audio_stock; RETURN result; END $$;
+REVOKE ALL ON FUNCTION public.audio_stock_public_summary() FROM PUBLIC,anon,authenticated;
+GRANT EXECUTE ON FUNCTION public.audio_stock_public_summary() TO service_role;

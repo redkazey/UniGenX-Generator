@@ -1,0 +1,76 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796651456708,
+      "tag": "0000_cloud_core_tables",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796651466813,
+      "tag": "0001_core_tables_server_access",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796652761128,
+      "tag": "0002_admin_provider_manual_tables",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1796657995237,
+      "tag": "0003_banner_motion_coupon",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1796895911170,
+      "tag": "0004_config_stock_inventory",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1796896050452,
+      "tag": "0005_config_master_reservations",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1796896145583,
+      "tag": "0006_config_stock_reuse_controls",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1796896188062,
+      "tag": "0007_config_master_price",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1797210461379,
+      "tag": "0008_application_update_notice",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1797210589797,
+      "tag": "0009_audio_stock_public_summary",
+      "breakpoints": true
+    }
+  ]
+}
